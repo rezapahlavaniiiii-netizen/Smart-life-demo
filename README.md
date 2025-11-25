@@ -1,1 +1,1 @@
-# Smart-life-demo
+# Smart-life-app
